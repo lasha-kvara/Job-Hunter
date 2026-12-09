@@ -50,3 +50,15 @@ recruiter asks for project detail.
 ## Pipeline
 - After each change, update `Linkedin Agent/linkedin-pipeline.md` (stage, contact, next step).
 - If nothing changed, say so in one sentence.
+
+## Gotchas
+Typical failure points. Check these before you act; add a line whenever a new mistake is found.
+- **One action per turn.** Check and draft, then stop; send one approved message, then stop. Never read and send in a row, and never poll in a loop.
+- **Session limits.** At most 5 conversations and under 20-25 minutes per session; do not reopen the same conversation repeatedly.
+- **Checkpoint = stop.** On a CAPTCHA, "unusual activity" or verification page, stop immediately and tell the user; never try to get around it.
+- **Salary only when asked.** State the profile figure only if the recruiter explicitly asks.
+- **Interview slots.** Show every proposed time to the user first; always include weekday, date, time and timezone.
+- **Anything not in the profile** (skills, companies, availability, robotics or ROS experience) is asked from the user, never guessed.
+- **Honest about AI** if asked (template 6).
+- **One browser profile.** Do not run at the same time as the Job Hunter agent.
+- **Update the pipeline** after each change; if nothing changed, say so in one sentence.
