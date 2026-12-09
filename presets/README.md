@@ -17,6 +17,7 @@ python search_jobs.py --list-presets
 | Preset | Default search | Typical titles it keeps |
 |---|---|---|
 | `qa-automation` | QA Automation Engineer | QA Engineer, SDET, Test Automation Engineer |
+| `qa-robotics` | Robotics QA Engineer | QA / SDET plus Simulation Test, SIL / HIL, V&V, Firmware Test Automation |
 | `frontend` | Frontend Engineer | Frontend / Front-End Developer, React Developer, UI Engineer |
 | `backend` | Backend Engineer | Backend Engineer, Java / Go / Python / Node.js / .NET Developer |
 | `fullstack` | Full Stack Engineer | Full Stack Engineer, Product Engineer |
