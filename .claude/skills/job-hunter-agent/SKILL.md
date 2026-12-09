@@ -134,3 +134,19 @@ Pause and ask instead of guessing when, during an approved application:
   Never keep answer tables, regex-to-answer rules or candidate data inside a script, and never
   reuse one job's answers for another job without checking each field. A skill-specific years field
   gets that skill's years from the playbook, never the total experience.
+
+## Gotchas
+Typical failure points. Check these before you act; add a line whenever a new mistake is found.
+- **Remote filter lies.** LinkedIn's `f_WT=2` (and the guest search API) also returns Hybrid and On-site jobs. Open each foreign job logged in, read the top-card workplace badge, and log the verified mode.
+- **`Georgia` means the US state.** In LinkedIn location text it resolves to the state; use `geoId=106315325` for the country.
+- **Easy Apply: never upload a CV.** Keep the pre-selected master ATS CV; an upload adds a duplicate to the user's LinkedIn resume list.
+- **Country code twice.** Look at the phone field first (prefix, separate box, dropdown). Type only the local number if a code is already there; the final value must never contain the code twice.
+- **Indeed SmartApply decoy buttons.** Hidden `hp-continue-button-*` buttons exist; click only the visible `continue-button` / `submit-application-button`.
+- **Greenhouse location is a react-select.** Clear it, type, then pick the first option that appears.
+- **"None of the above"** only when nothing applies, never together with positive options.
+- **Years per skill.** A skill-specific years field gets that skill's years from the playbook, never the total experience.
+- **Salary conversion.** Use today's rate (not remembered), round up (100 per month, 1,000 per year), and log the rate, date and figure.
+- **Old postings.** Company-board APIs list open jobs only; "stale" jobs are flagged, not dropped. Check the report and pipeline for duplicates (company + role or jobId) before shortlisting.
+- **Tests and assessments** (Codility, HackerRank, BairesDev Test Taker, etc.) belong to the user. Report that one is waiting; do not take it.
+- **One browser profile.** Headed and headless share it, and so do the Job Hunter and LinkedIn agents: run only one at a time.
+- **Never anchor on one title.** Search every title variant (SDET, QA Automation, Test Automation, robotics and simulation variants); one title misses most vacancies.

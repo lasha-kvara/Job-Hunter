@@ -409,6 +409,9 @@ try:
     samples = {
         "qa-automation": (["Senior QA Automation Engineer", "SDET II", "Test Automation Lead"],
                           ["Data Quality Analyst", "Growth Marketer (QA Automation)", "Senior Backend Engineer"]),
+        "qa-robotics": (["Simulation Test Engineer", "SIL / HIL Test Engineer", "Verification & Validation Engineer",
+                         "Firmware Test Automation Engineer", "SDET II"],
+                        ["Process Validation Engineer", "Cleaning Validation Specialist", "Senior Backend Engineer"]),
         "frontend": (["Senior Frontend Engineer", "React Developer", "Front-End Developer"],
                      ["Product Designer", "Backend Engineer"]),
         "backend": (["Senior Backend Engineer (Go)", "Java Developer", "Node.js Engineer"],
